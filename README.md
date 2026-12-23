@@ -16,6 +16,6 @@ These five projects cover remote control, sensor interfaces and embedded automat
 
 ## Documentation status
 
-Each project page summarises the work and lists the supporting material still to be added. This repository currently contains documentation only. Firmware, schematics and test records have yet to be published.
+The [crane case study](projects/remote-crane/) covers the system architecture, controller mapping, TCP command format and prototype limitations. The other four projects have brief summaries. This repository currently contains documentation only.
 
 [Project documentation template](templates/project.md)
