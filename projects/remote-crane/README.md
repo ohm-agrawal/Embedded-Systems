@@ -65,10 +65,7 @@ The main engineering challenges were communication latency and integration acros
 
 The stop button closes the TCP connection. The scale model has no documented test results for loss of communication or independent emergency stopping.
 
-## Sources and figure credits
+## Publication
 
-Atharva Barve, Rishikesh Asgekar, Om Agrawal and Ketki Deshmukh, *Remotely Operated Heavy Machinery*, 2025 project manuscript. Section III documents the control loop and Figures 1–4 show the system architecture, interface, LabVIEW logic and camera stream.
-
-The prototype photograph comes from the symposium poster. The front panel, control diagrams and camera view are Figures 2, 3a, 3b and 4 of the manuscript.
-
-This page documents the design. The original ESP32 firmware and editable LabVIEW VI are unavailable in this repository.
+*Remotely Operated Heavy Machinery* — Conference manuscript, 2025.  
+4th International Conference on Distributed Computing and Electrical Circuits and Electronics (ICDCECE).
