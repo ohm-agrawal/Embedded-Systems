@@ -1,8 +1,6 @@
 # Embedded Systems
 
-[Om Ravi Agrawal](https://github.com/ohm-agrawal) · Academic projects
-
-These five projects cover remote control, sensor interfaces and embedded automation. My final-year project combines an ESP32 for crane motion with a Raspberry Pi for onboard video.
+Five embedded systems demonstrate remote motion control, environmental sensing, muscle-driven actuation, alarm monitoring and obstacle detection.
 
 ## Project index
 

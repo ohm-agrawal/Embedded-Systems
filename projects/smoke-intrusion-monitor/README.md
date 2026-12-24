@@ -1,15 +1,7 @@
-[All projects](../../README.md)
+[All embedded projects](../../README.md)
 
-# Smoke and Burglar Monitoring System
+# Smoke and intrusion monitoring system
 
-Built a NodeMCU ESP8266 system using IR/smoke sensors and a buzzer, interfaced with LabVIEW SCADA for monitoring.
+A NodeMCU ESP8266 monitors infrared and smoke sensors. A buzzer provides a local alert, and LabVIEW displays sensor activity.
 
 **Platform and tools** — NodeMCU ESP8266, LabVIEW
-
-## Design question
-
-How did each sensor input affect the buzzer and LabVIEW display?
-
-## Supporting material to add
-
-Wiring, firmware, LabVIEW files and observed responses for each input combination.

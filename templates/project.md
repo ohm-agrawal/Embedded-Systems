@@ -1,8 +1,8 @@
 # Project title
 
-## Objective and contribution
+## System objective
 
-Describe the problem, the intended behaviour and your contribution to the project.
+Describe what the system does, its inputs and outputs, and its operating constraints.
 
 ## System design
 
