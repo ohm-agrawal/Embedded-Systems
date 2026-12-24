@@ -39,11 +39,11 @@ For example, pressing R1 increases the first target angle while leaving the seco
 ## Command sequence
 
 1. LabVIEW opens a TCP connection before entering the control loop.
-2. Each iteration reads the selected inputs and formats both target angles as text.
+2. On each iteration, LabVIEW reads the selected inputs and sends both target angles as a text message.
 3. The ESP32 parses the two integers and updates the servo positions.
 4. The software stop button ends the loop and closes the connection.
 
-An illustrative message for target angles of 90° and 45° is `servo1:90 servo2:45`. These values represent commands. The project report does not describe independent position measurements.
+For example, `servo1:90 servo2:45` sets the target angles to 90° and 45°, respectively. The project report does not describe independent position measurements.
 
 ## LabVIEW implementation
 
@@ -55,15 +55,15 @@ Both branches produce the same two-angle message. In the first branch, the knobs
 
 ### Onboard camera view
 
-The Raspberry Pi displayed the webcam stream in a separate viewer during the capture shown below.
+The screenshot below shows the live webcam feed in a separate viewer on the Raspberry Pi desktop.
 
 ![Camera feed in the Raspberry Pi desktop viewer](images/camera.jpg)
 
 ## Findings and limitations
 
-The main engineering challenges were communication latency and integration across LabVIEW, the ESP32 and the Raspberry Pi. End-to-end delay and positioning error were not quantified.
+The main engineering challenges are managing communication latency and integrating LabVIEW with the ESP32 and Raspberry Pi. The project report provides no measurements of end-to-end delay or positioning error.
 
-The stop button closes the TCP connection. The scale model has no documented test results for loss of communication or independent emergency stopping.
+The stop button closes the TCP connection. The report does not document how the model responds to a connection loss or whether an independent emergency stop works.
 
 ## Publication
 
