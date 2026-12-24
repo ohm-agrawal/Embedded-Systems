@@ -22,7 +22,7 @@ Surface electrodes pick up changes in electrical activity as the forearm muscles
 
 ## Servo response
 
-**[Watch the hand and servo demonstration](media/servo-demo.mp4)** · 10.4 seconds · Silent MP4
+**[Watch the hand and servo demonstration](media/servo-demo.mp4)**
 
 The test alternates between a clenched fist and an open hand. The two frames below show the white servo horn at different orientations. The servo appears in the lower-left corner of each frame.
 
