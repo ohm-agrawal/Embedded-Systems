@@ -13,6 +13,6 @@ Four embedded systems demonstrate remote motion control, environmental sensing, 
 
 ## Documentation status
 
-The [crane case study](projects/remote-crane/) covers the system architecture, controller mapping, TCP command format and prototype limitations. The [soil monitoring project](projects/soil-monitoring/) documents the sensor interfaces, pin assignments and enclosure designs. The remaining two projects have brief summaries. This repository currently contains documentation only.
+The [crane case study](projects/remote-crane/) covers the system architecture, controller mapping, TCP command format and prototype limitations. The [soil monitoring project](projects/soil-monitoring/) documents the sensor interfaces, pin assignments and enclosure designs. The [EMG bench test](projects/emg-prosthetic-arm/) shows forearm electrodes and servo movement. The smoke and intrusion monitor has a brief summary. This repository currently contains documentation only.
 
 [Project documentation template](templates/project.md)
